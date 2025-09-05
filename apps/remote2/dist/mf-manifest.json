@@ -1,0 +1,109 @@
+{
+  "id": "remote2",
+  "name": "remote2",
+  "metaData": {
+    "name": "remote2",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "remote2"
+    },
+    "remoteEntry": {
+      "name": "remote2.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "remote2",
+    "pluginVersion": "0.18.3",
+    "prefetchInterface": false,
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "id": "remote2:react-dom/client",
+      "name": "react-dom/client",
+      "version": "19.1.1",
+      "singleton": true,
+      "requiredVersion": "^19.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "remote2.js",
+            "static/js/465.0d986253.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "remote2:react-dom",
+      "name": "react-dom",
+      "version": "19.1.1",
+      "singleton": true,
+      "requiredVersion": "^19.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "remote2.js",
+            "static/js/465.0d986253.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "remote2:react",
+      "name": "react",
+      "version": "19.1.1",
+      "singleton": true,
+      "requiredVersion": "^19.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "remote2.js",
+            "static/js/465.0d986253.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    }
+  ],
+  "remotes": [],
+  "exposes": [
+    {
+      "id": "remote2:Widget",
+      "name": "Widget",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/__federation_expose_Widget.f20176a1.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./Widget"
+    }
+  ]
+}

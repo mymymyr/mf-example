@@ -1,0 +1,127 @@
+{
+  "id": "remote2",
+  "name": "remote2",
+  "metaData": {
+    "name": "remote2",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "remote2"
+    },
+    "remoteEntry": {
+      "name": "remote2.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "remote2",
+    "pluginVersion": "0.18.3",
+    "prefetchInterface": false,
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "singleton": true,
+      "requiredVersion": "^19.1.1",
+      "shareScope": "default",
+      "eager": true,
+      "name": "react-dom/client",
+      "version": "19.1.1",
+      "id": "remote2:react-dom/client",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "remote2.js",
+            "static/js/465.0d986253.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./Widget"
+      ]
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^19.1.1",
+      "shareScope": "default",
+      "eager": true,
+      "name": "react-dom",
+      "version": "19.1.1",
+      "id": "remote2:react-dom",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "remote2.js",
+            "static/js/465.0d986253.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^19.1.1",
+      "shareScope": "default",
+      "eager": true,
+      "name": "react",
+      "version": "19.1.1",
+      "id": "remote2:react",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "remote2.js",
+            "static/js/465.0d986253.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./Widget"
+      ]
+    }
+  ],
+  "remotes": [],
+  "exposes": [
+    {
+      "path": "./Widget",
+      "id": "remote2:Widget",
+      "name": "Widget",
+      "requires": [
+        "react",
+        "react-dom/client"
+      ],
+      "file": "src/Widget.js",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/__federation_expose_Widget.f20176a1.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      }
+    }
+  ]
+}

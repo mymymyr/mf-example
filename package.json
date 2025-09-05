@@ -1,0 +1,18 @@
+{
+  "name": "mf-example",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:host": "npm --workspace apps/host run dev",
+    "dev:remote": "npm --workspace apps/remote run dev",
+    "dev:remote2": "npm --workspace apps/remote2 run dev",
+    "build:host": "npm --workspace apps/host run build",
+    "build:remote": "npm --workspace apps/remote run build",
+    "build:remote2": "npm --workspace apps/remote2 run build",
+    "build:all": "npm run build:remote && npm run build:remote2 && npm run build:host",
+    "bundle": "node scripts/prepare-dist.mjs",
+    "build:run": "npm run build:all && npm run bundle && node server.mjs"
+  }
+}
